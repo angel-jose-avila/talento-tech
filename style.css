@@ -1,0 +1,67 @@
+/*   *selector universal */
+/*  p selector de etiqueta */
+/*  .selector de clase */
+/*  #selector de id */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: yellow;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+header h1 {
+    color: black;
+    text-align: center;
+    font-size: 50px;
+    line-height: 60px;
+    background-color: rgb(255, 255, 255);
+}
+
+li a{
+    list-style: none;
+    text-decoration: none;
+    color: rgb(162, 4, 4);
+}
+
+li {
+    display: inline-block;
+    margin: 0px 20px;   
+}
+
+.cabecera {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-bottom: 2px solid rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+    /* queda fijo en la parte superior al hacer scroll */
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky
+    
+}
+
+main {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+h3 {
+    text-align: center;
+}
