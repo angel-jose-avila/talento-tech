@@ -1,4 +1,6 @@
-proyecyo de una pagina de wed de compra y ventas de productytos al estilo de Mercado libre.
+proyecyo de una pagina de wed de compra y ventas de productos al estilo de Mercado libre.
+
+el proyecto se encuentra en desarrollo, pero la idea es esa, ahora en verano repasaremos todo lo visto en clase para darle un forma mas profecional
 
 ERRORES QUE COMETI, Y DE LOS QUE APRENDI:
 1. No colocar correctamente las rutas de las imagenes, lo que hacia que no se vieran en las paginas, y me llevo a tener que cambiar todas las rutas de todas las imagenes de todas las paginas.
