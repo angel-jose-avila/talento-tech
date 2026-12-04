@@ -65,3 +65,77 @@ main {
 h3 {
     text-align: center;
 }
+/* ===== Fichas de productos ===== */
+
+/* el selector * pinta todo de amarillo, por eso le damos blanco a todo lo que hay dentro de la ficha */
+.ficha,
+.ficha * {
+    background-color: rgb(255, 255, 255);
+}
+
+.ficha {
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+/* efecto al pasar el mouse por encima */
+.ficha:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.ficha .ficha-imagen {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    background-color: rgb(222, 184, 135);
+    border-bottom: 2px solid rgb(0, 0, 0);
+}
+
+.ficha .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid rgb(0, 0, 0);
+}
+
+.ficha .ficha-categoria {
+    background-color: rgb(162, 4, 4);
+    color: white;
+    margin-bottom: 10px;
+}
+
+.ficha .card-title {
+    font-size: 28px;
+}
+
+.ficha .card-text {
+    font-family: Arial, sans-serif;
+    color: rgb(80, 80, 80);
+}
+
+.ficha .ficha-precio {
+    font-size: 30px;
+    color: rgb(0, 128, 0);
+    margin: 0;
+}
+
+.ficha .card-footer {
+    border-top: none;
+    padding-bottom: 15px;
+}
+
+.ficha .ficha-boton {
+    background-color: rgb(162, 4, 4);
+    color: white;
+    font-size: 20px;
+}
+
+.ficha .ficha-boton:hover {
+    background-color: black;
+    color: yellow;
+}
