@@ -49,108 +49,55 @@
 
         <h3>Todo lo que necesitas para hacer de tu casa un hogar </h3>
 
+        <!--Carrito: JavaScript cambia estos textos-->
+        <p>Productos en el carrito: <span id="contador">0</span></p>
+        <p id="mensaje"></p>
+
         <!--Fichas de los productos-->
-        <section class="container my-5">
-            <div class="row g-4">
+        <section class="productos">
 
-                <!--Ficha 1-->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <article class="card h-100 ficha">
-                        <!--Cuando tengas la foto, cambia este div por: <img src="../imagenes/mesa.jpg" class="card-img-top" alt="Mesa de comedor"> -->
-                        <div class="ficha-imagen">🪵</div>
-                        <div class="card-body">
-                            <span class="badge ficha-categoria">Comedor</span>
-                            <h4 class="card-title">Mesa de comedor</h4>
-                            <p class="card-text">Mesa en madera de roble macizo para 6 personas. Acabado en barniz natural.</p>
-                            <p class="ficha-precio">$ 1.250.000</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="contacto.html" class="btn ficha-boton w-100">Comprar</a>
-                        </div>
-                    </article>
-                </div>
-
-                <!--Ficha 2-->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <article class="card h-100 ficha">
-                        <div class="ficha-imagen">🪑</div>
-                        <div class="card-body">
-                            <span class="badge ficha-categoria">Comedor</span>
-                            <h4 class="card-title">Silla clásica</h4>
-                            <p class="card-text">Silla en madera de pino con asiento tapizado. Resistente y cómoda.</p>
-                            <p class="ficha-precio">$ 180.000</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="contacto.html" class="btn ficha-boton w-100">Comprar</a>
-                        </div>
-                    </article>
-                </div>
-
-                <!--Ficha 3-->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <article class="card h-100 ficha">
-                        <div class="ficha-imagen">📚</div>
-                        <div class="card-body">
-                            <span class="badge ficha-categoria">Sala</span>
-                            <h4 class="card-title">Biblioteca de 5 niveles</h4>
-                            <p class="card-text">Estantería en madera de cedro, ideal para libros y decoración.</p>
-                            <p class="ficha-precio">$ 650.000</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="contacto.html" class="btn ficha-boton w-100">Comprar</a>
-                        </div>
-                    </article>
-                </div>
-
-                <!--Ficha 4-->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <article class="card h-100 ficha">
-                        <div class="ficha-imagen">🛏️</div>
-                        <div class="card-body">
-                            <span class="badge ficha-categoria">Habitación</span>
-                            <h4 class="card-title">Cama doble</h4>
-                            <p class="card-text">Cama de 1.40 x 1.90 m en madera de teca con cabecero tallado a mano.</p>
-                            <p class="ficha-precio">$ 1.480.000</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="contacto.html" class="btn ficha-boton w-100">Comprar</a>
-                        </div>
-                    </article>
-                </div>
-
-                <!--Ficha 5-->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <article class="card h-100 ficha">
-                        <div class="ficha-imagen">🖥️</div>
-                        <div class="card-body">
-                            <span class="badge ficha-categoria">Oficina</span>
-                            <h4 class="card-title">Escritorio</h4>
-                            <p class="card-text">Escritorio en madera de pino con dos cajones. Perfecto para estudiar o trabajar.</p>
-                            <p class="ficha-precio">$ 520.000</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="contacto.html" class="btn ficha-boton w-100">Comprar</a>
-                        </div>
-                    </article>
-                </div>
-
-                <!--Ficha 6-->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <article class="card h-100 ficha">
-                        <div class="ficha-imagen">🔪</div>
-                        <div class="card-body">
-                            <span class="badge ficha-categoria">Cocina</span>
-                            <h4 class="card-title">Tabla de picar</h4>
-                            <p class="card-text">Tabla en madera de guayacán, curada con aceite mineral apto para alimentos.</p>
-                            <p class="ficha-precio">$ 65.000</p>
-                        </div>
-                        <div class="card-footer">
-                            <a href="contacto.html" class="btn ficha-boton w-100">Comprar</a>
-                        </div>
-                    </article>
-                </div>
-
+            <div class="producto">
+                <h4>Mesa de comedor</h4>
+                <p>Mesa de roble para 6 personas.</p>
+                <p>Precio: $ 1.250.000</p>
+                <button onclick="agregarAlCarrito('Mesa de comedor')">Agregar al carrito</button>
             </div>
+
+            <div class="producto">
+                <h4>Silla</h4>
+                <p>Silla de pino, resistente y cómoda.</p>
+                <p>Precio: $ 180.000</p>
+                <button onclick="agregarAlCarrito('Silla')">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <h4>Biblioteca</h4>
+                <p>Estantería de cedro con 5 niveles.</p>
+                <p>Precio: $ 650.000</p>
+                <button onclick="agregarAlCarrito('Biblioteca')">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <h4>Cama doble</h4>
+                <p>Cama de teca con cabecero tallado.</p>
+                <p>Precio: $ 1.480.000</p>
+                <button onclick="agregarAlCarrito('Cama doble')">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <h4>Escritorio</h4>
+                <p>Escritorio de pino con dos cajones.</p>
+                <p>Precio: $ 520.000</p>
+                <button onclick="agregarAlCarrito('Escritorio')">Agregar al carrito</button>
+            </div>
+
+            <div class="producto">
+                <h4>Tabla de picar</h4>
+                <p>Tabla de guayacán para la cocina.</p>
+                <p>Precio: $ 65.000</p>
+                <button onclick="agregarAlCarrito('Tabla de picar')">Agregar al carrito</button>
+            </div>
+
         </section>
     </main>
 
@@ -160,6 +107,8 @@
         
     </footer>
 
+    <!--archivo de JavaScript, va al final para que la pagina ya este cargada-->
+    <script src="../script.js"></script>
 </body>
 
 </html>
